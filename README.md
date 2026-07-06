@@ -34,14 +34,11 @@ size_categories:
 
 ### Complete ASO guide + mobile app cold start strategy — keyword research, UGC growth, TikTok/Instagram/YouTube marketing
 
-[![GitHub stars](https://img.shields.io/github/stars/Gingiris/gingiris-aso-growth?style=social)](https://github.com/Gingiris/gingiris-aso-growth/stargazers)
-[![GitHub forks](https://img.shields.io/github/forks/Gingiris/gingiris-aso-growth?style=social)](https://github.com/Gingiris/gingiris-aso-growth/network/members)
-[![GitHub watchers](https://img.shields.io/github/watchers/Gingiris/gingiris-aso-growth?style=social)](https://github.com/Gingiris/gingiris-aso-growth/watchers)
+[![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-skills?style=social)](https://github.com/Gingiris-1031/gingiris-skills/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Website](https://img.shields.io/badge/Website-gingiris.com-blue)](https://www.gingiris.com)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Gingiris/gingiris-aso-growth/pulls)
-[![Last Commit](https://img.shields.io/github/last-commit/Gingiris/gingiris-aso-growth?color=blue)](https://github.com/Gingiris/gingiris-aso-growth/commits/main)
-[![Contributors](https://img.shields.io/github/contributors/Gingiris/gingiris-aso-growth?color=orange)](https://github.com/Gingiris/gingiris-aso-growth/graphs/contributors)
+[![Website](https://img.shields.io/badge/Website-gingiris.tools-blue)](https://gingiris.tools)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Gingiris-1031/gingiris-skills/pulls)
+[![Last Commit](https://img.shields.io/github/last-commit/Gingiris-1031/gingiris-skills?color=blue)](https://github.com/Gingiris-1031/gingiris-skills/commits/main)
 
 **[English](#english) | [中文](#中文版)**
 
@@ -49,9 +46,21 @@ size_categories:
 
 ---
 
+> 📌 **Distribution mirror only** — the playbook's home (and the copy that gets every update) is **[gingiris-skills/skills/gingiris-aso-growth](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-aso-growth)** in the Gingiris monorepo; please file issues there. Landing page: [gingiris.tools](https://gingiris.tools)
+
+## 📦 Install
+
+```bash
+npx skills add Gingiris-1031/gingiris-aso-growth
+# or
+clawhub install gingiris-aso-growth
+```
+
+---
+
 > 💡 **Need a 1-on-1 architecture call for your B2B/Open-source launch? Book a session for $200** (Crypto/USDT and Wire Transfer accepted) — [Contact @Iris_carrot on Telegram](https://t.me/Iris_carrot)
 >
-> Or visit **[gingiris.com](https://gingiris.com/en)** — Iris's consulting practice with 1:1 sessions, startup coaching, and enterprise retainer options.
+> Or visit **[gingiris.tools](https://gingiris.tools)** — Iris's consulting practice with 1:1 sessions, startup coaching, and enterprise retainer options.
 
 ## Table of Contents
 
@@ -140,7 +149,7 @@ Real app store optimization results from developers using this playbook:
 
 **Featured Apps**: Spark Lab • Bonjour! • Nomofly • PaperGen • Kigland • EezyCollab • KusaPics • Trickle • Buddie • Jazz • 万物时 • Sheet0 • Teabie • MolyPix.AI • TANKA • BoomCut • Wegic • Kuse • 观擦 • Medeo • memU • CAMEL-AI • Second Me • Leapility • OpenAgents • TEN-framework • Datastrato • 小浣熊 *and more...*
 
-> 📢 **Grew your app with this playbook?** We'd love to feature your story! [Submit your case study](https://github.com/Gingiris/gingiris-aso-growth/issues/new?labels=success-story&title=🎉+Success+Story:+[Your+App])
+> 📢 **Grew your app with this playbook?** We'd love to feature your story! [Submit your case study](https://github.com/Gingiris-1031/gingiris-skills/issues/new?labels=success-story&title=🎉+Success+Story:+[Your+App])
 
 ---
 
@@ -156,7 +165,7 @@ If you find this ASO playbook useful, a GitHub Star ⭐ helps others discover it
 
 This app store optimization playbook is available as a **ClawHub Skill** — install it directly into Claude Code, OpenClaw, or any compatible AI agent:
 
-[![Install on ClawHub](https://img.shields.io/badge/Install_on-ClawHub-blue?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0tMiAxNWwtNS01IDEuNDEtMS40MUwxMCAxNC4xN2w3LjU5LTcuNTlMMTkgOGwtOSA5eiIvPjwvc3ZnPg==)](https://clawhub.ai/s17chgpcnapq54m54xxkc8ge4983hzj2/gingiris-aso-growth)
+[![Install on ClawHub](https://img.shields.io/badge/Install_on-ClawHub-blue?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xMiAyQzYuNDggMiAyIDYuNDggMiAxMnM0LjQ4IDEwIDEwIDEwIDEwLTQuNDggMTAtMTBTMTcuNTIgMiAxMiAyem0tMiAxNWwtNS01IDEuNDEtMS40MUwxMCAxNC4xN2w3LjU5LTcuNTlMMTkgOGwtOSA5eiIvPjwvc3ZnPg==)](https://clawhub.ai/gingiris-1031/skills/gingiris-aso-growth)
 
 ```bash
 clawhub install gingiris-aso-growth
@@ -164,7 +173,7 @@ clawhub install gingiris-aso-growth
 
 > Your AI agent can then help you optimize app store listings, research keywords, and plan UGC campaigns.
 >
-> 📦 **Also available**: [All Gingiris Growth Playbooks on ClawHub](https://clawhub.ai/u/gingiris)
+> 📦 **Also available**: [All Gingiris Growth Playbooks on ClawHub](https://clawhub.ai/gingiris-1031)
 
 ---
 
@@ -307,10 +316,10 @@ Want all four playbooks in one comprehensive package? Get the **Open-Source Proj
 
 | Playbook | Focus | Link |
 |:---------|:------|:-----|
-| gingiris-launch | Go-to-Market Strategy Playbook | [GitHub](https://github.com/Gingiris/gingiris-launch) |
-| gingiris-opensource | Open Source Launch Marketing | [GitHub](https://github.com/Gingiris/gingiris-opensource) |
-| gingiris-b2b-growth | B2B SaaS Growth Playbook | [GitHub](https://github.com/Gingiris/gingiris-b2b-growth) |
-| gingiris-user-interview | User Interview Playbook | [GitHub](https://github.com/Gingiris/gingiris-user-interview) |
+| gingiris-launch | Go-to-Market Strategy Playbook | [GitHub](https://github.com/Gingiris-1031/gingiris-launch) |
+| gingiris-opensource | Open Source Launch Marketing | [GitHub](https://github.com/Gingiris-1031/gingiris-opensource) |
+| gingiris-b2b-growth | B2B SaaS Growth Playbook | [GitHub](https://github.com/Gingiris-1031/gingiris-b2b-growth) |
+| gingiris-user-interview | User Interview Playbook | [GitHub](https://github.com/Gingiris-1031/gingiris-user-interview) |
 
 ---
 
@@ -338,18 +347,18 @@ A: Yes — Google Play's algorithm weights different signals (install velocity, 
 A: That's exactly what it's optimized for. The case studies are Chinese indie apps that broke into US Top 100 — but the tactics translate to any non-US team going global.
 
 **Q: Who built this?**
-A: [Iris Wei (生姜)](https://github.com/Gingiris) — former cofounder/COO of [AFFiNE](https://github.com/toeverything/AFFiNE), advisor to 150+ AI startups including mobile-first products, 30x #1 Product Hunt winner.
+A: [Iris Wei (生姜)](https://github.com/Gingiris-1031) — former cofounder/COO of [AFFiNE](https://github.com/toeverything/AFFiNE), advisor to 150+ AI startups including mobile-first products, 30x #1 Product Hunt winner.
 
 ---
 
 ## 🔗 Related Gingiris Skills
 
-- **[gingiris-growth-finder](https://github.com/Gingiris/gingiris-growth-finder)** — Meta-router that picks the right growth playbook
-- **[gingiris-launch](https://github.com/Gingiris/gingiris-launch)** — Mobile app launch on Product Hunt (yes, mobile-only PH launches work — the skill knows how)
-- **[gingiris-opensource](https://github.com/Gingiris/gingiris-opensource)** — OSS mobile apps (Bitwarden, Signal pattern)
-- **[gingiris-b2b-growth](https://github.com/Gingiris/gingiris-b2b-growth)** — Mobile B2B SaaS (sales productivity, field tools)
+- **[gingiris-growth-finder](https://github.com/Gingiris-1031/gingiris-growth-finder)** — Meta-router that picks the right growth playbook
+- **[gingiris-launch](https://github.com/Gingiris-1031/gingiris-launch)** — Mobile app launch on Product Hunt (yes, mobile-only PH launches work — the skill knows how)
+- **[gingiris-opensource](https://github.com/Gingiris-1031/gingiris-opensource)** — OSS mobile apps (Bitwarden, Signal pattern)
+- **[gingiris-b2b-growth](https://github.com/Gingiris-1031/gingiris-b2b-growth)** — Mobile B2B SaaS (sales productivity, field tools)
 
-All five at [skills.sh/Gingiris](https://skills.sh/Gingiris).
+All five at [skills.sh/Gingiris-1031](https://skills.sh/Gingiris-1031).
 
 <!-- JSON-LD for SEO/GEO. AI engines (ChatGPT, Perplexity, Claude, Gemini) parse this. -->
 <script type="application/ld+json">
@@ -361,16 +370,16 @@ All five at [skills.sh/Gingiris](https://skills.sh/Gingiris).
   "applicationSubCategory": "Claude Skill",
   "operatingSystem": "Any (Claude Code, Cursor, Codex, Amp, Cline)",
   "description": "ASO and mobile app growth playbook for 2026. Complete App Store Optimization guide. ASO keyword ranking, App Store and Google Play listing optimization, app cold start, UGC creator operations, TikTok/Instagram Reels/YouTube Shorts marketing, AI-matrix content scaling, mobile user acquisition.",
-  "url": "https://skills.sh/Gingiris/gingiris-aso-growth",
-  "downloadUrl": "https://github.com/Gingiris/gingiris-aso-growth",
-  "installUrl": "https://skills.sh/Gingiris/gingiris-aso-growth",
+  "url": "https://skills.sh/Gingiris-1031/gingiris-aso-growth",
+  "downloadUrl": "https://github.com/Gingiris-1031/gingiris-aso-growth",
+  "installUrl": "https://skills.sh/Gingiris-1031/gingiris-aso-growth",
   "license": "https://opensource.org/licenses/MIT",
   "author": {
     "@type": "Person",
     "name": "Iris Wei",
     "alternateName": "生姜",
-    "url": "https://github.com/Gingiris",
-    "sameAs": ["https://gingiris.com"]
+    "url": "https://github.com/Gingiris-1031",
+    "sameAs": ["https://gingiris.tools"]
   },
   "keywords": "ASO, App Store Optimization, app cold start, mobile app growth, mobile user acquisition, UGC creator, TikTok marketing, Instagram Reels, YouTube Shorts, creator matrix, ASO keywords, App Store ranking, Google Play optimization"
 }
@@ -392,4 +401,4 @@ All five at [skills.sh/Gingiris](https://skills.sh/Gingiris).
 | **gingiris-skills** | 🛠️ Full toolkit: 12 Claude Code skills bundled | [Gingiris/gingiris-skills](https://huggingface.co/datasets/Gingiris/gingiris-skills) |
 | **growth-tools** | 📚 Blog & tools hub | [Gingiris/growth-tools](https://huggingface.co/datasets/Gingiris/growth-tools) |
 
-All playbooks live at [gingiris.com](https://gingiris.com) and [skills.sh/Gingiris](https://skills.sh/Gingiris).
+All playbooks live at [gingiris.tools](https://gingiris.tools) and [skills.sh/Gingiris-1031](https://skills.sh/Gingiris-1031).
