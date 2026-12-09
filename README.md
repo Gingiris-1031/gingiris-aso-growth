@@ -26,6 +26,14 @@ size_categories:
 - n<1K
 ---
 
+<!-- gingiris-hub:start -->
+<p align="center"><a href="https://tools.gingiris.com/skills/aso-growth/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-aso-growth"><img src="https://raw.githubusercontent.com/Gingiris-1031/gingiris-skills/main/docs/assets/gingiris-skills-en.png" alt="Gingiris Skills — Make your next move." width="100%"></a></p>
+
+> **Part of [Gingiris Skills](https://github.com/Gingiris-1031/gingiris-skills)** — this repository is an archived mirror; the maintained version lives in the monorepo. 本仓库是归档镜像，最新版在主仓库。
+>
+> Install: `npx -y skills add Gingiris-1031/gingiris-skills --skill gingiris-aso-growth` · Free tool: [CPM calculator](https://tools.gingiris.com/tools/cpm-calculator/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-aso-growth) · [Skill page](https://tools.gingiris.com/skills/aso-growth/?utm_source=github&utm_medium=readme&utm_campaign=gingiris-aso-growth) · [Gingiris](https://gingiris.com)
+<!-- gingiris-hub:end -->
+
 <div align="center">
 
 <img src="assets/logo.png" alt="Gingiris Logo" width="120" />
@@ -36,7 +44,7 @@ size_categories:
 
 [![GitHub stars](https://img.shields.io/github/stars/Gingiris-1031/gingiris-skills?style=social)](https://github.com/Gingiris-1031/gingiris-skills/stargazers)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
-[![Website](https://img.shields.io/badge/Website-gingiris.tools-blue)](https://gingiris.tools)
+[![Website](https://img.shields.io/badge/Website-tools.gingiris.com-blue)](https://tools.gingiris.com)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/Gingiris-1031/gingiris-skills/pulls)
 [![Last Commit](https://img.shields.io/github/last-commit/Gingiris-1031/gingiris-skills?color=blue)](https://github.com/Gingiris-1031/gingiris-skills/commits/main)
 
@@ -46,7 +54,7 @@ size_categories:
 
 ---
 
-> 📌 **Distribution mirror only** — the playbook's home (and the copy that gets every update) is **[gingiris-skills/skills/gingiris-aso-growth](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-aso-growth)** in the Gingiris monorepo; please file issues there. Landing page: [gingiris.tools](https://gingiris.tools)
+> 📌 **Distribution mirror only** — the playbook's home (and the copy that gets every update) is **[gingiris-skills/skills/gingiris-aso-growth](https://github.com/Gingiris-1031/gingiris-skills/tree/main/skills/gingiris-aso-growth)** in the Gingiris monorepo; please file issues there. Landing page: [tools.gingiris.com](https://tools.gingiris.com)
 
 ## 📦 Install
 
@@ -60,7 +68,7 @@ clawhub install gingiris-aso-growth
 
 > 💡 **Need a 1-on-1 architecture call for your B2B/Open-source launch? Book a session for $200** (Crypto/USDT and Wire Transfer accepted) — [Contact @Iris_carrot on Telegram](https://t.me/Iris_carrot)
 >
-> Or visit **[gingiris.tools](https://gingiris.tools)** — Iris's consulting practice with 1:1 sessions, startup coaching, and enterprise retainer options.
+> Or visit **[tools.gingiris.com](https://tools.gingiris.com)** — Iris's consulting practice with 1:1 sessions, startup coaching, and enterprise retainer options.
 
 ## Table of Contents
 
@@ -124,7 +132,7 @@ clawhub install gingiris-aso-growth
 
 ## Why This Playbook?
 
-Created by **Iris (生姜iris)**, former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) (60k+ stars). This app store optimization playbook documents battle-tested ASO strategies and mobile app growth tactics.
+Created by **Iris (生姜iris)**, former cofounder & COO of [AFFiNE](https://github.com/toeverything/AFFiNE) (0→33K stars). This app store optimization playbook documents battle-tested ASO strategies and mobile app growth tactics.
 
 ### What You'll Learn
 
@@ -379,7 +387,7 @@ All five at [skills.sh/Gingiris-1031](https://skills.sh/Gingiris-1031).
     "name": "Iris Wei",
     "alternateName": "生姜",
     "url": "https://github.com/Gingiris-1031",
-    "sameAs": ["https://gingiris.tools"]
+    "sameAs": ["https://tools.gingiris.com"]
   },
   "keywords": "ASO, App Store Optimization, app cold start, mobile app growth, mobile user acquisition, UGC creator, TikTok marketing, Instagram Reels, YouTube Shorts, creator matrix, ASO keywords, App Store ranking, Google Play optimization"
 }
@@ -401,4 +409,4 @@ All five at [skills.sh/Gingiris-1031](https://skills.sh/Gingiris-1031).
 | **gingiris-skills** | 🛠️ Full toolkit: 12 Claude Code skills bundled | [Gingiris/gingiris-skills](https://huggingface.co/datasets/Gingiris/gingiris-skills) |
 | **growth-tools** | 📚 Blog & tools hub | [Gingiris/growth-tools](https://huggingface.co/datasets/Gingiris/growth-tools) |
 
-All playbooks live at [gingiris.tools](https://gingiris.tools) and [skills.sh/Gingiris-1031](https://skills.sh/Gingiris-1031).
+All playbooks live at [tools.gingiris.com](https://tools.gingiris.com) and [skills.sh/Gingiris-1031](https://skills.sh/Gingiris-1031).
